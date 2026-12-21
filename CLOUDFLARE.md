@@ -1,0 +1,5 @@
+# Cloudflare Pages migration — landing page
+
+This is the static marketing site for fakenewsprank.com; do not use it for app.fakenewsprank.com or randomdailynews.com. Connect the GitHub repository in Cloudflare Pages using the review branch for preview only. Framework preset: None. Build command: none. Build output directory: repository root (.) or use a static output folder containing HTML, css, js, assets and components. Confirm /, /terms, /privacy and /contact work; Pages serves extensionless HTML paths. Verify mobile layout and every create link. Existing /create and /buy paths redirect to the app; checkout itself is not modified. No Firebase credentials are needed for this landing page. Set the custom domain only after testing. If the app requires auth, its root currently routes to login or dashboard. No production deployment is performed here.
+
+Pricing cards intentionally omitted while checkout is being reworked. Confirm whether to reintroduce pricing and analytics before launch. No conversion lift is claimed without measurement.
